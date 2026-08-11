@@ -1,0 +1,6 @@
+{
+  "name": "Music Player",
+  "description": "A sleek, responsive music player with audio synthesis, real-time visualizer, curated library, custom playlists, equalizer controls, and synced lyrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
